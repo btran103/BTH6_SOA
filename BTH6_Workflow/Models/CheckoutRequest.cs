@@ -12,8 +12,3 @@ public class CheckoutItem
     public int ProductId { get; set; }
     public int Quantity { get; set; }
 }
-
-public class UpdateStatusRequest
-{
-    public string Status { get; set; } = "";
-}

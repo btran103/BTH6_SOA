@@ -72,10 +72,10 @@ C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\staticwebassets.build.j
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\staticwebassets.development.json
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\swae.build.ex.cache
-C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\BTH6_Ord.95A6A701.Up2Date
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\BTH6_OrderService.dll
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\refint\BTH6_OrderService.dll
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\BTH6_OrderService.pdb
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\BTH6_OrderService.genruntimeconfig.cache
 C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\ref\BTH6_OrderService.dll
+C:\nam4\SOA\BTH6_SOA\BTH6_OrderService\obj\Debug\net10.0\BTH6_OrderService.sourcelink.json

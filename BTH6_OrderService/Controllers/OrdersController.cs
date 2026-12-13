@@ -109,7 +109,8 @@ public class OrdersController : ControllerBase
             "pending", "paid", "shipping", "completed", "cancelled"
         };
 
-        if (!allowedStatuses.Contains(request.Status?.ToLower()))
+        if (string.IsNullOrWhiteSpace(request.Status) ||
+            !allowedStatuses.Contains(request.Status.ToLower()))
             return BadRequest("Trạng thái không hợp lệ.");
 
         var order = await _db.Orders.FindAsync(id);

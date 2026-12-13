@@ -78,4 +78,4 @@ C:\nam4\SOA\BTH6_SOA\BTH6_ProductService\obj\Debug\net10.0\refint\BTH6_ProductSe
 C:\nam4\SOA\BTH6_SOA\BTH6_ProductService\obj\Debug\net10.0\BTH6_ProductService.pdb
 C:\nam4\SOA\BTH6_SOA\BTH6_ProductService\obj\Debug\net10.0\BTH6_ProductService.genruntimeconfig.cache
 C:\nam4\SOA\BTH6_SOA\BTH6_ProductService\obj\Debug\net10.0\ref\BTH6_ProductService.dll
-C:\nam4\SOA\BTH6_SOA\BTH6_ProductService\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\nam4\SOA\BTH6_SOA\BTH6_ProductService\obj\Debug\net10.0\BTH6_ProductService.sourcelink.json
