@@ -1,0 +1,6 @@
+@BTH6_ReportingService_HostAddress = http://localhost:5290
+
+GET {{BTH6_ReportingService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

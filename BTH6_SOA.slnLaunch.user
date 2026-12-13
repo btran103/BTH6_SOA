@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BTH6_OrderService\\BTH6_OrderService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BTH6_ProductService\\BTH6_ProductService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BTH6_ReportingService\\BTH6_ReportingService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BTH6_Workflow\\BTH6_Workflow.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

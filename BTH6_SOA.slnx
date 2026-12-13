@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BTH6_OrderService/BTH6_OrderService.csproj" />
+  <Project Path="BTH6_ProductService/BTH6_ProductService.csproj" />
+  <Project Path="BTH6_ReportingService/BTH6_ReportingService.csproj" />
+  <Project Path="BTH6_Workflow/BTH6_Workflow.csproj" />
+</Solution>

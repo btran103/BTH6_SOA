@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\nam4\\SOA\\BTH6_SOA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9868605-4727-6644-1330-0F0EB10810EF}|BTH6_ReportingService\\BTH6_ReportingService.csproj|c:\\nam4\\soa\\bth6_soa\\bth6_reportingservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C9868605-4727-6644-1330-0F0EB10810EF}|BTH6_ReportingService\\BTH6_ReportingService.csproj|solutionrelative:bth6_reportingservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\nam4\\SOA\\BTH6_SOA\\BTH6_ReportingService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BTH6_ReportingService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\nam4\\SOA\\BTH6_SOA\\BTH6_ReportingService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BTH6_ReportingService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T13:05:31.222Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

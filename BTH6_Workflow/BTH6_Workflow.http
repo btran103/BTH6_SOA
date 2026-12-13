@@ -1,0 +1,6 @@
+@BTH6_Workflow_HostAddress = http://localhost:5052
+
+GET {{BTH6_Workflow_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
